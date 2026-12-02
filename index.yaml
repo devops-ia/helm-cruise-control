@@ -3,6 +3,27 @@ entries:
   cruise-control:
   - apiVersion: v2
     appVersion: jdk17-cc3.1.0-iam2.4.0
+    created: "2026-12-02T21:12:07.817910772Z"
+    description: A Helm chart to deploy Cruise Control for Apache Kafka
+    digest: 76aae28bd896af2b407899cf78556ccabfc13a5bb3176d9150903bd2806cb7d2
+    home: https://github.com/devops-ia/helm-cruise-control
+    icon: https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Apache_Kafka_logo.svg/330px-Apache_Kafka_logo.svg.png
+    keywords:
+    - cruise-control
+    - apache-kafka
+    maintainers:
+    - email: hello@ialejandro.rocks
+      name: ialejandro
+      url: https://ialejandro.rocks
+    name: cruise-control
+    sources:
+    - https://github.com/cruise-control-for-kafka/cruise-control
+    type: application
+    urls:
+    - https://github.com/devops-ia/helm-cruise-control/releases/download/v4.0.14/cruise-control-4.0.14.tgz
+    version: 4.0.14
+  - apiVersion: v2
+    appVersion: jdk17-cc3.1.0-iam2.4.0
     created: "2026-11-28T07:24:35.837984789Z"
     description: A Helm chart to deploy Cruise Control for Apache Kafka
     digest: ab57905dea8ef7e3e5e9c639347791e4f0074610eaf06c33f170add7179af7a0
@@ -865,4 +886,4 @@ entries:
     urls:
     - https://github.com/devops-ia/helm-cruise-control/releases/download/v1.0.0/cruise-control-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-28T07:24:35.838461647Z"
+generated: "2026-12-02T21:12:07.818502369Z"
